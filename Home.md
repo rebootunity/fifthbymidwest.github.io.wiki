@@ -1,6 +1,1 @@
-Welcome to the fifthbymidwest.github.io wiki!
-
-
-Roadmpa
-
-- Confirm account via email before registration
+Is there a way to make a Table of Contents here from the other Wiki pages?
